@@ -3,7 +3,8 @@ name: CRM Sync - Service Usage
 on:
   workflow_dispatch:
   schedule:
-    - cron:  00 3 * * *
+    - cron: '0 8 * * *'
+      timezone: 'Europe/Madrid'
 
 permissions:
   contents: read
